@@ -20,11 +20,6 @@
         },
         {
           "color": "#C10230",
-          "name": "Brand",
-          "slug": "brand"
-        },
-        {
-          "color": "#C10230",
           "name": "Primary",
           "slug": "primary"
         },

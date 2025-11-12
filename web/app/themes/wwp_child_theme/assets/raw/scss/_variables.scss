@@ -78,7 +78,6 @@ $color-theme-black          : $color-theme-base; //Black
 // Old color variable matching
 $color-base             : $color-theme-base;
 $background-base        : $background-theme-base;
-$color-brand            : $color-theme-brand;
 $color-primary          : $color-theme-primary;
 $color-secondary        : $color-theme-secondary;
 $color-tertiary         : $color-theme-tertiary;
@@ -88,6 +87,7 @@ $color-grey-light       : $color-theme-grey-light;
 $color-grey-medium      : $color-theme-grey-medium;
 $color-grey-dark        : $color-theme-grey-dark;
 $color-black            : $color-theme-black;
+$color-brand            : $color-theme-primary;
 $color-theme-blue       : #0275D8;
 $color-theme-mediumblue : #5BC0DE;
 
