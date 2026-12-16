@@ -91,6 +91,7 @@ define ('WPLANG', 'fr_FR');
  * Custom Settings
  */
 define('AUTOMATIC_UPDATER_DISABLED', !in_array(WP_ENV,['staging','production']));
+define('WP_AUTO_UPDATE_CORE', true);
 define('DISABLE_WP_CRON', env('DISABLE_WP_CRON') ?: false);
 define('DISALLOW_FILE_EDIT', true);
 define('FS_METHOD','direct');
@@ -158,3 +159,5 @@ define("WWP_PLUGIN_TRANSLATOR_MANAGER",WonderWp\Plugin\Translator\Child\Translat
 //define("WWP_PLUGIN_VIDEO_MANAGER",WonderWp\Plugin\Video\Child\VideoThemeManager::class);
 //define("WWP_PLUGIN_VOTE_MANAGER",WonderWp\Plugin\Vote\Child\VoteThemeManager::class);
 //define("WWP_PLUGIN_ALERTE_MANAGER",WonderWp\Plugin\Alerte\Child\AlerteThemeManager::class);
+//define("WWP_PLUGIN_BP_MANAGER",WonderWp\Plugin\Bp\Child\BpThemeManager::class);
+//define("WWP_PLUGIN_MAP_MANAGER",WonderWp\Plugin\Map\Child\MapThemeManager::class);

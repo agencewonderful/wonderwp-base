@@ -7,14 +7,17 @@
  */
 function wwp_theme_setup()
 {
-    $request = \WonderWp\Component\HttpFoundation\Request::getInstance();
-    if(!$request->getSession()->isStarted() && session_status() === PHP_SESSION_NONE && defined('WP_USE_THEMES') && WP_USE_THEMES ) {
-        $request->getSession()->start();
-    }
+    \WonderWp\Plugin\Core\Http\SessionHelper::ensureStarted(true);
     get_template_part('/includes/ThemeManager');
     get_template_part('/includes/ChildThemeManager');
     $setupManager = new WonderWp\Theme\Child\ChildThemeManager();
     $setupManager->run();
+}
+
+if(!function_exists('trad')) {
+    function trad($key, $domain = WWP_THEME_TEXTDOMAIN) {
+        return __($key, $domain);
+    }
 }
 
 function getSvgIcon($iconName)
