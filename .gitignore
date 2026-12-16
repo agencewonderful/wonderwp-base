@@ -42,6 +42,7 @@ web/app/themes/wwp_child_theme/assets/final/modern
 # Plugins
 web/app/plugins/*
 !web/app/plugins/.gitkeep
+!/web/app/plugins/wwp-admin-guide
 web/app/plugins/*/build/
 
 # Tests

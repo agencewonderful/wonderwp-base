@@ -100,6 +100,7 @@
             "WonderWp\\Plugin\\RGPD\\Child\\": "web\/app\/themes\/wwp_child_theme\/plugins\/wwp-rgpd\/includes",
             "WonderWp\\Plugin\\Trombinoscope\\Child\\": "web\/app\/themes\/wwp_child_theme\/plugins\/wwp-trombinoscope\/includes",
             "WonderWp\\Plugin\\Cron\\": "web\/app\/plugins\/wwp-cron\/includes",
+            "WonderWp\\Plugin\\AdminGuide\\": "web\/app\/plugins\/wwp-admin-guide\/includes",
             "WonderWp\\Plugin\\Actu\\Child\\": "web\/app\/themes\/wwp_child_theme\/plugins\/wwp-actu\/includes",
             "WonderWp\\Plugin\\Search\\Child\\": "web\/app\/themes\/wwp_child_theme\/plugins\/wwp-search\/includes",
             "WonderWp\\Plugin\\Stats\\Child\\": "web\/app\/themes\/wwp_child_theme\/plugins\/wwp-stats\/includes",
